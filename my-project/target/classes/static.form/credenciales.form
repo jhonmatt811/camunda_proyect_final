@@ -1,0 +1,46 @@
+{
+  "components": [
+    {
+      "label": "Nombre del usuario ",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_19r5ewf",
+        "columns": null
+      },
+      "id": "Field_1w1nlip",
+      "key": "usuario",
+      "description": "Ingrese nombre de usuario"
+    },
+    {
+      "label": "contraseña",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_19r5ewf",
+        "columns": null
+      },
+      "id": "Field_1xyj7a3",
+      "key": "password",
+      "description": "Ingrese pin de seguriad"
+    },
+    {
+      "label": "Correo",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_07oenl6",
+        "columns": null
+      },
+      "id": "Field_1rhy5mk",
+      "key": "correo",
+      "description": "Porfavor ingresar correo"
+    }
+  ],
+  "type": "default",
+  "id": "userKeys",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.44.0"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

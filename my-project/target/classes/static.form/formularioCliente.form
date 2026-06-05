@@ -1,0 +1,35 @@
+{
+  "components": [
+    {
+      "label": "Motivo del problema",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0pe1kun",
+        "columns": null
+      },
+      "id": "Field_0ti0rho",
+      "key": "motivo",
+      "description": "Ingrese el motivo del problema (urgente, consulta, reclamo )"
+    },
+    {
+      "label": "Descripcion",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_06qr93y",
+        "columns": null
+      },
+      "id": "Field_0aku1zu",
+      "key": "descripcion",
+      "description": "Describa el problema o consulta en cuestion"
+    }
+  ],
+  "type": "default",
+  "id": "formularioCliente",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.44.0"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

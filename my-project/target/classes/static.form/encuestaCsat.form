@@ -1,0 +1,46 @@
+{
+  "components": [
+    {
+      "label": "",
+      "values": [
+        {
+          "label": "Muy Bueno",
+          "value": "value"
+        },
+        {
+          "label": "Bueno",
+          "value": "value2"
+        },
+        {
+          "label": "Ok",
+          "value": "value3"
+        },
+        {
+          "label": "Malo",
+          "value": "value4"
+        },
+        {
+          "label": "Terrible",
+          "value": "value5"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_05ah8pa",
+        "columns": null
+      },
+      "id": "Field_0t2wk8f",
+      "key": "radio_8a7qqa",
+      "description": "Porfavor califica el  servisio proveido por el equipo de atencion al cliente"
+    }
+  ],
+  "type": "default",
+  "id": "encuestaCsat",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.44.0"
+  },
+  "executionPlatform": "Camunda Platform",
+  "executionPlatformVersion": "7.24.0",
+  "schemaVersion": 19
+}

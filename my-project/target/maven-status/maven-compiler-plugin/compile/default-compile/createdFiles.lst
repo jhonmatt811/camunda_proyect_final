@@ -1,0 +1,10 @@
+com\example\workflow\AnalisisBIDelegate.class
+com\example\workflow\ProcesarInformacionDelegate.class
+com\example\workflow\CerrarCasoCRMDelegate.class
+com\example\workflow\model\AutenticacionLog.class
+com\example\workflow\ProcessOrderApplication.class
+com\example\workflow\repository\TicketRepository.class
+com\example\workflow\model\Ticket.class
+com\example\workflow\NotificarClienteDelegate.class
+com\example\workflow\GenerateTicketDelegate.class
+com\example\workflow\repository\AutenticacionLogRepository.class
